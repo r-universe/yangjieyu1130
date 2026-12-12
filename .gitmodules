@@ -1,5 +1,7 @@
 [submodule ".registry"]
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
 	branch = HEAD
+[submodule "cnmarket"]
+	path = cnmarket
+	url = https://github.com/yangjieyu1130/catchcnmarket
